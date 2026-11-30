@@ -8,6 +8,13 @@ A practical buyer reference for finding footwear, handbags, winter outerwear, st
 - **All 100 Curated Brand Catalogs (A–Z)**: [https://edaog.com/brands/](https://edaog.com/brands/)
 - **Photo Search vs. Traditional Album/Agent Workflow**: [2026 Comparison Guide](https://edaog.com/replica-photo-search-vs-yupoo-agents/)
 
+### Interactive Buyer Tools & Checklist
+- [Interactive Sneaker & Shoe Size Calculator (CM -> EU/US/UK)](https://edaog.com/shoe-size-calculator/)
+- [Interactive Luxury Bag Size Comparator (CM & Capacity)](https://edaog.com/bag-size-comparator/)
+- [Interactive Watch Diameter (36-44mm) & Bracelet Calculator](https://edaog.com/watch-size-guide/)
+- [Interactive Sneaker Batch Decoder (GX, LJR, PK 4.0, FK, LW, M, XA, BD)](https://edaog.com/batch-decoder/)
+- [2026 Catalog Evaluation Checklist](https://edaog.com/best-replica-sites-2026-guide/)
+
 ## Footwear Insole CM Quick Reference
 Always measure a comfortable removable sneaker insole in centimeters (`cm`) before confirming EU sizing:
 
