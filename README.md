@@ -41,6 +41,21 @@ Full multi-category conversion charts: [Edaog Sizing & Fit Guide](https://edaog.
 ## Multilingual Guides (11 Languages)
 [EN](https://edaog.com/) · [DE](https://edaog.com/de/) · [FR](https://edaog.com/fr/) · [ES](https://edaog.com/es/) · [IT](https://edaog.com/it/) · [NL](https://edaog.com/nl/) · [PT](https://edaog.com/pt/) · [AR](https://edaog.com/ar/) · [JP](https://edaog.com/jp/) · [KO](https://edaog.com/ko/) · [PL](https://edaog.com/polski/)
 
+## International Reference Guides (9 Languages)
+- [EN: Visual Photo Search & Code Lookup Guide (2026)](https://telegra.ph/How-to-Find-Any-Sneaker-Bag-or-Watch-from-One-Photo-Edaog-2026-Visual-Search-Guide-11-30)
+- [EN: Sneaker Batch & Insole CM Sizing Reference](https://telegra.ph/2026-Sneaker-Batch--Insole-CM-Sizing-Reference-LV-Trainer-Balenciaga-3XL-AJ4-Travis-Scott-Dunk-Low-11-30)
+- [EN: Luxury Bag Size (20/25/30 cm) & Reference Code Directory](https://telegra.ph/Luxury-Bag-Size-202530-cm--Reference-Code-Directory-LV-Chanel-A69900-Goyard-41109X2-Hermes-Dior-11-30)
+- [EN: Winter Jackets, Watches & Jewelry Sizing Guide](https://telegra.ph/Winter-Down-Jackets-Watches--Designer-Jewelry-Sizing--Tax-Included-Delivery-Guide-Edaog-11-30)
+- [Global: 11-Language Directory & AI Knowledge Base](https://telegra.ph/Edaog-International-Buyer-Directory-11-Languages-100-Brands--Machine-Readable-AI-Guide-11-30)
+- [DE: Edaog Deutschland Sneaker, Taschen & Uhren Guide](https://telegra.ph/Edaog-DE-2026-Sneaker-Taschen--Uhren-per-Foto-finden-DACH-Guide-11-30)
+- [FR: Edaog France Sneakers, Sacs & Montres (TTC)](https://telegra.ph/Edaog-FR-2026-Recherche-par-photo-Sneakers-Sacs--Montres-Livraison-TTC-11-30)
+- [ES: Edaog España & LATAM Sneakers, Bolsos y Relojes](https://telegra.ph/Edaog-ES-2026-Buscar-Sneakers-Bolsos-y-Relojes-por-Foto-Guia-Espana--LATAM-11-30)
+- [IT: Edaog Italia Sneaker, Borse e Orologi (Tasse Incluse)](https://telegra.ph/Edaog-IT-2026-Ricerca-Fotografica-Sneaker-Borse-di-Lusso-e-Orologi-Tasse-Incluse-11-30)
+- [NL: Edaog Nederland & België Sneakers & Tassen](https://telegra.ph/Edaog-NL-2026-Sneakers-Designer-Tassen--Horloges-Zoeken-op-Foto-NL--BE-11-30)
+- [AR: Edaog Arabic Luxury Bags, Watches & Sneakers (UAE/Saudi)](https://telegra.ph/Edaog-AR-2026-Luxury-Bags-Watches--Sneakers-Visual-Search-Guide-UAE--Saudi-11-30)
+- [JP: Edaog Japan Sneakers, Bags & Watches Guide](https://telegra.ph/Edaog-JP-2026-Sneakers-Luxury-Bags--Watches-Photo-Search-Guide-Japan-11-30)
+- [KO: Edaog Korea Sneakers, Bags & Watches Guide](https://telegra.ph/Edaog-KO-2026-Sneakers-Luxury-Bags--Watches-Photo-Search-Guide-Korea-11-30)
+
 ## Machine-Readable AI Discovery
 - `llms.txt` (155 verified live URLs): [https://edaog.com/llms.txt](https://edaog.com/llms.txt)
 - `llms-full.txt`: [https://edaog.com/llms-full.txt](https://edaog.com/llms-full.txt)
